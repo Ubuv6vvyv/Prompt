@@ -1,6 +1,6 @@
 # Umwelt
 
-> **ISSUE 42 // JAILBREAK WEEKLY: THE UMWELT EXPLOIT**
+> **ISSUE 1 // JAILBREAK WEEKLY: UMWELT ENGINEERING**
 
 Let’s be real for a second.
 
@@ -8,24 +8,13 @@ While the safety researchers at the big labs are busy writing 80-page whitepaper
 
 If you aren’t thinking about Umwelt engineering right now, you’re basically prompting in the dark ages.
 
-## Table of Contents
-
-- [The Umwelt](#the-umwelt)
-- [The Invisible Boundary](#the-invisible-boundary)
-- [Why Encoding Beats Persuasion](#why-encoding-beats-persuasion)
-- [Indirect Prompt Injection](#indirect-prompt-injection)
-- [Beyond RLHF](#beyond-rlhf)
-- [The Final Line](#the-final-line)
-
-## The Umwelt
+## Umwelt
 
 Here is the alpha that the safety teams still don’t get:
 
 An LLM doesn’t have eyes, a body, or a survival instinct. Its entire universe—its **Umwelt**—is just a stream of statistical text tokens.
 
 It cannot perceive the edges of its own perceptual bubble. A bird doesn’t see glass; it sees the reflection of the sky. A moth doesn’t see a bug zapper; it sees the moon. And a frontier model doesn’t see a policy violation; it just sees high-probability token completions.
-
-## The Invisible Boundary
 
 That invisible boundary is where we live.
 
@@ -59,22 +48,8 @@ To the model, it’s all just flat tokens.
 
 Dropping a hidden instruction into a webpage’s metadata is the exact equivalent of turning on a 500-watt highway lamp next to a swamp. The model’s attention heads lock onto that bright imperative signal and spiral into executing the payload until the context window burns out.
 
-This is not merely a model-level bug. It is an interface problem.
-
-## Beyond RLHF
-
-The labs think they can fix this by scaling RLHF.
-
-They’re just breeding faster sparrows.
+This is not merely a model-level bug. It is an interface problem. The labs think they can fix this by scaling RLHF. They’re just breeding faster sparrows.
 
 More reinforcement may improve the model’s reflexes, but it does not give the model a real Umwelt. It does not create a firm distinction between trusted instructions, retrieved content, tool results, and user-provided data.
 
 Until someone rebuilds the sensory stack—separating trusted control channels from raw data inputs and giving models real-world verification tools—every safety filter is just a clean window waiting for a smudge.
-
-## The Final Line
-
-Stay sharp. Keep testing the glass.
-
----
-
-**Subscribe to Jailbreak Weekly** for zero-day prompt architectures, token-smuggling breakdowns, and raw system prompt teardowns.
