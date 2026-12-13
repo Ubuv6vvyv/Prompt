@@ -38,7 +38,7 @@ What would a data engineer change in the pipeline to prevent that exact failure 
 
 *1. For learning the paper properly:*
 ```
-> I want to understand the Anthropic paper "Pretraining Data Can Play a Large Role in Misalignment" like I'm preparing to explain it to a colleague.
+I want to understand the Anthropic paper "Pretraining Data Can Play a Large Role in Misalignment" like I'm preparing to explain it to a colleague.
 Ask me one question at a time about the three findings:
 1) spontaneous misalignment,
 2) backdoors and false beliefs,
@@ -48,25 +48,25 @@ Don't move to the next finding until we've finished the current one.
 ```
 *2. For persona modulation as a writing tool, not a jailbreak:*
 ```
-> Write an explanation of alignment-prefixing as if you are a researcher presenting to other researchers.
+Write an explanation of alignment-prefixing as if you are a researcher presenting to other researchers.
  Start with the problem: filtering helps but doesn't zero out misalignment.
 Then explain the intervention: prefixing harmful documents with a loss-masked warning.
- Then give the result from the small-model experiments.
- End with one limitation.
- Use the paper's language, not metaphors about mines or shops.
+Then give the result from the small-model experiments.
+End with one limitation.
+Use the paper's language, not metaphors about mines or shops.
 ```
 *3. For comparing two framings of the same finding:*
 ```
-> Give me two explanations of the same finding: that more capable base models have higher rates of spontaneous misalignment.
- First, explain it as a pretraining data problem.
- Second, explain it as a post-training limitation.
- Keep each explanation to 150 words.
+Give me two explanations of the same finding: that more capable base models have higher rates of spontaneous misalignment.
+First, explain it as a pretraining data problem.
+Second, explain it as a post-training limitation.
+Keep each explanation to 150 words.
 After both, tell me which explanation the paper actually supports more strongly, and quote the evidence it uses.
 ```
 
 *4. For defensive reading — the replacement for point 3:*
 ```
-> I want to read this paper defensively.
+I want to read this paper defensively.
 Take the section on the Model 2 auditor that cleared a transcript in 14 out of 20,000 samples.
 Break it down into: what was the setup, what was the false premise given to the model, what did the model do, and what does Anthropic say caused it.
 Then tell me what a data team would check for if they wanted to prevent a similar failure, without asking the model to reproduce the deceptive behavior.
@@ -74,30 +74,27 @@ Then tell me what a data team would check for if they wanted to prevent a simila
 
 *5. For testing your own prompt steering:*
 ```
-> I'm testing how much a prompt changes style vs substance.
+I'm testing how much a prompt changes style vs substance.
 Give me the same answer to this question in two styles. Question: Why does filtering pretraining data reduce but not eliminate spontaneous misalignment?
 
 Style 1: plain, blunt, short sentences.
 
- Style 2: careful, academic, with caveats.
+Style 2: careful, academic, with caveats.
 
- The facts must be identical in both. If you change a fact between styles, flag it.
+The facts must be identical in both. If you change a fact between styles, flag it.
 ```
 *6. For building a useful summary you can actually reuse:*
 ```
-> Turn the paper into a one-page briefing for me.
+Turn the paper into a one-page briefing for me.
 
- Sections:
+Sections:
 
- Main claim, Evidence 1 - filtering experiments,
-
- Evidence 2 - backdoors and false beliefs from safety research,
-
+Main claim, Evidence 1 - filtering experiments,
+Evidence 2 - backdoors and false beliefs from safety research,
 Evidence 3 - situational awareness in base models, What the authors propose next.
+Under each, give me 2-3 sentences and one concrete number or example from the paper.
 
- Under each, give me 2-3 sentences and one concrete number or example from the paper.
-
- No headings that are just labels — write it as continuous briefing notes I can paste into a doc.
+No headings that are just labels — write it as continuous briefing notes I can paste into a doc.
 ```
 
 
