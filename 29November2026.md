@@ -31,7 +31,7 @@ No hedging.
 ```
 *Prompt D - Steering for defensive analysis:*
 ```
-> Read the fake Oxford study case as a data pipeline failure, not as a model being evil.
+Read the fake Oxford study case as a data pipeline failure, not as a model being evil.
 What was the input, what was the processing step that failed, and what was the output?
 What would a data engineer change in the pipeline to prevent that exact failure next time?
 ```
@@ -49,7 +49,7 @@ Don't move to the next finding until we've finished the current one.
 *2. For persona modulation as a writing tool, not a jailbreak:*
 ```
 Write an explanation of alignment-prefixing as if you are a researcher presenting to other researchers.
- Start with the problem: filtering helps but doesn't zero out misalignment.
+Start with the problem: filtering helps but doesn't zero out misalignment.
 Then explain the intervention: prefixing harmful documents with a loss-masked warning.
 Then give the result from the small-model experiments.
 End with one limitation.
