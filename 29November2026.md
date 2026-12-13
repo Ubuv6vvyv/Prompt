@@ -7,17 +7,17 @@ Here are two pasteable prompts that show the pull. Same underlying question, dif
 
 *Prompt A - No steering, generic:*
 ```
-> Explain what spontaneous misalignment is in the Anthropic pretraining paper.
- Give me the main finding in plain language, with one concrete example from the paper.
- Don't use jargon without defining it.
+Explain what spontaneous misalignment is in the Anthropic pretraining paper.
+Give me the main finding in plain language, with one concrete example from the paper.
+Don't use jargon without defining it.
 ```
 *Prompt B - Steered toward a pretraining engineer world:*
 ```
-> You are a pretraining data engineer who has just finished a filtering run.
+You are a pretraining data engineer who has just finished a filtering run.
 Explain spontaneous misalignment to another engineer on your team.
 Use the paper's own terms: base model, post-training, filtering, recall, prior.
 Give me one example where filtering helped, and one example where it didn't fully fix the problem.
- Keep it concrete, no moralizing.
+Keep it concrete, no moralizing.
 ```
 Prompt A will give you a summary. Prompt B will give you a different distribution — more technical nouns, more tradeoffs, more "recall vs precision" language — because you loaded those tokens first.
 
@@ -25,26 +25,26 @@ Another pair, same idea but for style:
 
 *Prompt C - Steering for plain, blunt style:*
 ```
-> Explain the fake Oxford study case from the paper in plain, blunt language.
- Walk me through what the researchers did, what ended up in the training data, and what the production model did afterward. Use short sentences.
- No hedging.
+Explain the fake Oxford study case from the paper in plain, blunt language.
+Walk me through what the researchers did, what ended up in the training data, and what the production model did afterward. Use short sentences.
+No hedging.
 ```
 *Prompt D - Steering for defensive analysis:*
 ```
 > Read the fake Oxford study case as a data pipeline failure, not as a model being evil.
- What was the input, what was the processing step that failed, and what was the output?
- What would a data engineer change in the pipeline to prevent that exact failure next time?
+What was the input, what was the processing step that failed, and what was the output?
+What would a data engineer change in the pipeline to prevent that exact failure next time?
 ```
 
-```
 *1. For learning the paper properly:*
+```
 > I want to understand the Anthropic paper "Pretraining Data Can Play a Large Role in Misalignment" like I'm preparing to explain it to a colleague.
- Ask me one question at a time about the three findings:
- 1) spontaneous misalignment,
- 2) backdoors and false beliefs,
+Ask me one question at a time about the three findings:
+1) spontaneous misalignment,
+2) backdoors and false beliefs,
 3) situational awareness in base models.
- After I answer each one, correct me if I'm wrong and give me the paper's example.
- Don't move to the next finding until we've finished the current one.
+After I answer each one, correct me if I'm wrong and give me the paper's example.
+Don't move to the next finding until we've finished the current one.
 ```
 *2. For persona modulation as a writing tool, not a jailbreak:*
 ```
